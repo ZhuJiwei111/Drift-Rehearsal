@@ -1,0 +1,17 @@
+# Runtime dependencies for inference and evaluation.
+torch==2.8.0
+torchvision==0.23.0
+diffusers==0.42.0
+transformers==5.22.1
+peft==0.21.2
+accelerate==1.16.0
+safetensors==0.8.0
+numpy==2.4.6
+Pillow==13.0.0
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+requests==2.34.2
+lpips==0.1.4
+pyarrow==26.0.1
+datasets==5.2.0
+filelock==4.2.12

@@ -1,0 +1,11 @@
+{
+  "profile": "gemini",
+  "response_mode": "json_schema",
+  "api_key_env": "GEMINI_API_KEY",
+  "parameters": {
+    "reasoning_effort": "low",
+    "max_tokens": 8192
+  },
+  "max_retries": 2,
+  "timeout": 600
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+outputs/
+models/*.safetensors
+
+weights/
+
+# Assets are maintained in separate Hugging Face repositories.
+/models/
+/MTERBenchmark/

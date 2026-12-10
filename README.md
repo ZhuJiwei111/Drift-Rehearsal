@@ -3,6 +3,10 @@
 Inference and evaluation for Drift Rehearsal and MTER-Bench (100 images,
 12 editing turns each).
 
+This repository contains inference, evaluation and image-metric code only.
+Training code for the two stages described in the paper is not part of this
+release.
+
 | Repository | Contents |
 | --- | --- |
 | [Code](https://github.com/ZhuJiwei111/Drift-Rehearsal) | Generation, evaluation and image metrics |
@@ -29,7 +33,9 @@ default and a separately served Judge VLM.
 
 ## Download
 
-For private access, authenticate with an authorized account using hf auth login.
+The model, benchmark and result repositories are public and need no
+authentication. If you later encounter an access error, run `hf auth login`
+and retry.
 
 ~~~bash
 # Student LoRA: generation

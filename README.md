@@ -6,9 +6,9 @@ Inference and evaluation for Drift Rehearsal and MTER-Bench (100 images,
 | Repository | Contents |
 | --- | --- |
 | [Code](https://github.com/ZhuJiwei111/Drift-Rehearsal) | Generation, evaluation and image metrics |
-| [Model](https://huggingface.co/IsaacZHU/Drift-Rehearsal) | Student LoRA |
-| [Benchmark](https://huggingface.co/datasets/IsaacZHU/MTER-Bench) | Sources, instructions, requirements and protocol |
-| [Results](https://huggingface.co/datasets/IsaacZHU/MTER-Bench-results) | Image-only results for seven methods |
+| [Model](https://huggingface.co/drift-rehearsal/Drift-Rehearsal) | Student LoRA |
+| [Benchmark](https://huggingface.co/datasets/drift-rehearsal/MTER-Bench) | Sources, instructions, requirements and protocol |
+| [Results](https://huggingface.co/datasets/drift-rehearsal/MTER-Bench-results) | Image-only results for seven methods |
 
 ## Setup
 
@@ -33,17 +33,17 @@ For private access, authenticate with an authorized account using hf auth login.
 
 ~~~bash
 # Student LoRA: generation
-hf download IsaacZHU/Drift-Rehearsal --local-dir models
+hf download drift-rehearsal/Drift-Rehearsal --local-dir models
 # Benchmark: generation or evaluation
-hf download IsaacZHU/MTER-Bench --repo-type dataset --local-dir MTERBenchmark
+hf download drift-rehearsal/MTER-Bench --repo-type dataset --local-dir MTERBenchmark
 # Optional: one method's results
-hf download IsaacZHU/MTER-Bench-results --repo-type dataset \
+hf download drift-rehearsal/MTER-Bench-results --repo-type dataset \
   --include "data/nano_banana_2-*.parquet" --include "*.md" \
   --include LICENSE --include NOTICE --include .gitattributes \
   --local-dir MTERBenchmark/generated
 ~~~
 
-Change nano_banana_2 to another [method split](https://huggingface.co/datasets/IsaacZHU/MTER-Bench-results).
+Change nano_banana_2 to another [method split](https://huggingface.co/datasets/drift-rehearsal/MTER-Bench-results).
 Remove all --include options to download every method.
 
 Download the external weights needed by your entry point:
@@ -142,7 +142,7 @@ python -m drift_rehearsal.official --help; tasks.jsonl uses index, image and
 context fields with 5 instructions for MSE or 10 for LME.
 
 For Python result loading and streaming, see the
-[result dataset card](https://huggingface.co/datasets/IsaacZHU/MTER-Bench-results).
+[result dataset card](https://huggingface.co/datasets/drift-rehearsal/MTER-Bench-results).
 
 ## License
 

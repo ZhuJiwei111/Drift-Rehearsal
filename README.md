@@ -33,9 +33,8 @@ default and a separately served Judge VLM.
 
 ## Download
 
-The model, benchmark and result repositories are public and need no
-authentication. If you later encounter an access error, run `hf auth login`
-and retry.
+The model, benchmark and result repositories are downloaded with the commands
+below. If a download reports an access error, run `hf auth login` and retry.
 
 ~~~bash
 # Student LoRA: generation
